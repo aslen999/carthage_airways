@@ -27,6 +27,8 @@ main (int argc, char *argv[])
   gtk_init (&argc, &argv);
 
   add_pixmap_directory (PACKAGE_DATA_DIR "/" PACKAGE "/pixmaps");
+  add_pixmap_directory ("pixmaps");
+  add_pixmap_directory ("../pixmaps");
 
   /*
    * The following code was added by Glade to create one of each component
@@ -34,6 +36,8 @@ main (int argc, char *argv[])
    * the project. Delete any components that you don't want shown initially.
    */
   window_main = create_window_main ();
+  /* fermer la fenetre arrete le programme */
+  g_signal_connect (window_main, "destroy", G_CALLBACK (gtk_main_quit), NULL);
   gtk_widget_show (window_main);
 
   gtk_main ();

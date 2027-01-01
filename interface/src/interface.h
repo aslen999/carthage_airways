@@ -3,3 +3,5 @@
  */
 
 GtkWidget* create_window_main (void);
+GtkWidget* create_dialog_suppression_aeroport (void);
+GtkWidget* create_dialog_aucun_aeroport (void);

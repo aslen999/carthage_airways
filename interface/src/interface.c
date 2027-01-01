@@ -31,28 +31,128 @@ create_window_main (void)
 {
   GtkWidget *window_main;
   GtkWidget *carthage_airways;
+  GtkWidget *fixed15;
   GtkWidget *notebook_principal;
-  GtkWidget *fixed2;
-  GtkWidget *alignment1;
-  GtkWidget *vbox1;
-  GtkWidget *auth_label_titre;
-  GtkWidget *fixed3;
-  GtkWidget *entry1;
-  GtkWidget *entry2;
-  GtkWidget *auth_entry_mdp;
-  GtkWidget *auth_entry_login;
-  GtkWidget *auth_label_erreur;
-  GtkWidget *auth_btn_connexion;
-  GtkWidget *fixed4;
-  GtkWidget *auth_label_titre;
-  GtkWidget *fixed5;
-  GtkWidget *notebook2;
+  GtkWidget *fixed2_0;
+  GtkWidget *alignment1_0;
+  GtkWidget *vbox1_1;
+  GtkWidget *auth_label_titre1;
+  GtkWidget *fixed3_0;
+  GtkWidget *entry1_0;
+  GtkWidget *entry2_0;
+  GtkWidget *auth_label_erreur_1;
+  GtkWidget *auth_btn_connexion_0;
+  GtkWidget *auth_entry_mdp_0;
+  GtkWidget *auth_entry_login_0;
+  GtkWidget *fixed4_0;
+  GtkWidget *auth_label_titre_2;
+  GtkWidget *fixed5_0;
+  GtkWidget *notebook2_0;
   GtkWidget *empty_notebook_page;
   GtkWidget *label9;
   GtkWidget *label10;
   GtkWidget *label11;
   GtkWidget *label12;
   GtkWidget *label13;
+  GtkWidget *fixed_aeroport;
+  GtkWidget *image_fond_aeroport;
+  GtkWidget *label_titre_aeroport;
+  GtkWidget *label_soustitre_aeroport;
+  GtkWidget *label_sec_fiche_aeroport;
+  GtkWidget *label_id_aeroport;
+  GtkWidget *entry_id_aeroport;
+  GtkWidget *label_code_iata_aeroport;
+  GtkWidget *entry_code_iata_aeroport;
+  GtkWidget *label_nom_aeroport;
+  GtkWidget *entry_nom_aeroport;
+  GtkWidget *label_ville_aeroport;
+  GtkWidget *entry_ville_aeroport;
+  GtkWidget *label_pays_aeroport;
+  GtkWidget *combobox_pays_aeroport;
+  GtkWidget *label_statut_aeroport;
+  GtkWidget *radiobutton_ouvert_aeroport;
+  GSList *radiobutton_ouvert_aeroport_group = NULL;
+  GtkWidget *radiobutton_ferme_aeroport;
+  GtkWidget *label_capacite_aeroport;
+  GtkWidget *hscale_capacite_aeroport;
+  GtkObject *spinbutton_capacite_aeroport_adj;
+  GtkWidget *spinbutton_capacite_aeroport;
+  GtkWidget *button_ajouter_aeroport;
+  GtkWidget *alignment_button_ajouter_aeroport;
+  GtkWidget *hbox_button_ajouter_aeroport;
+  GtkWidget *image_button_ajouter_aeroport;
+  GtkWidget *label_button_ajouter_aeroport;
+  GtkWidget *button_modifier_aeroport;
+  GtkWidget *alignment_button_modifier_aeroport;
+  GtkWidget *hbox_button_modifier_aeroport;
+  GtkWidget *image_button_modifier_aeroport;
+  GtkWidget *label_button_modifier_aeroport;
+  GtkWidget *button_supprimer_aeroport;
+  GtkWidget *alignment_button_supprimer_aeroport;
+  GtkWidget *hbox_button_supprimer_aeroport;
+  GtkWidget *image_button_supprimer_aeroport;
+  GtkWidget *label_button_supprimer_aeroport;
+  GtkWidget *button_vider_aeroport;
+  GtkWidget *alignment_button_vider_aeroport;
+  GtkWidget *hbox_button_vider_aeroport;
+  GtkWidget *image_button_vider_aeroport;
+  GtkWidget *label_button_vider_aeroport;
+  GtkWidget *label_sec_statistiques_aeroport;
+  GtkWidget *button_calculer_statistiques_aeroport;
+  GtkWidget *alignment_button_calculer_statistiques_aeroport;
+  GtkWidget *hbox_button_calculer_statistiques_aeroport;
+  GtkWidget *image_button_calculer_statistiques_aeroport;
+  GtkWidget *label_button_calculer_statistiques_aeroport;
+  GtkWidget *scrolledwindow_statistiques_aeroport;
+  GtkWidget *treeview_statistiques_aeroport;
+  GtkWidget *label_sec_recherche_aeroport;
+  GtkWidget *notebook_recherche_aeroport;
+  GtkWidget *fixed_critere_id_aeroport;
+  GtkWidget *label_critere_id_aeroport;
+  GtkWidget *entry_critere_id_aeroport;
+  GtkWidget *label_onglet_recherche_aeroport_1;
+  GtkWidget *fixed_critere_code_aeroport;
+  GtkWidget *label_critere_code_aeroport;
+  GtkWidget *entry_critere_code_aeroport;
+  GtkWidget *label_onglet_recherche_aeroport_2;
+  GtkWidget *fixed_critere_nom_aeroport;
+  GtkWidget *label_critere_nom_aeroport;
+  GtkWidget *entry_critere_nom_aeroport;
+  GtkWidget *label_onglet_recherche_aeroport_3;
+  GtkWidget *fixed_critere_ville_aeroport;
+  GtkWidget *label_critere_ville_aeroport;
+  GtkWidget *entry_critere_ville_aeroport;
+  GtkWidget *label_onglet_recherche_aeroport_4;
+  GtkWidget *fixed_critere_multi_aeroport;
+  GtkWidget *label_critere_multi_ville_aeroport;
+  GtkWidget *entry_critere_multi_ville_aeroport;
+  GtkWidget *label_critere_multi_pays_aeroport;
+  GtkWidget *combobox_critere_multi_pays_aeroport;
+  GtkWidget *label_onglet_recherche_aeroport_5;
+  GtkWidget *checkbutton_ouverts_aeroport;
+  GtkWidget *checkbutton_trier_nom_aeroport;
+  GtkWidget *button_rechercher_aeroport;
+  GtkWidget *alignment_button_rechercher_aeroport;
+  GtkWidget *hbox_button_rechercher_aeroport;
+  GtkWidget *image_button_rechercher_aeroport;
+  GtkWidget *label_button_rechercher_aeroport;
+  GtkWidget *button_tout_afficher_aeroport;
+  GtkWidget *alignment_button_tout_afficher_aeroport;
+  GtkWidget *hbox_button_tout_afficher_aeroport;
+  GtkWidget *image_button_tout_afficher_aeroport;
+  GtkWidget *label_button_tout_afficher_aeroport;
+  GtkWidget *scrolledwindow_aeroport;
+  GtkWidget *treeview_aeroport;
+  GtkWidget *label_sec_charge_aeroport;
+  GtkWidget *calendar_charge_aeroport;
+  GtkWidget *label_departs_charge_aeroport;
+  GtkWidget *label_valeur_departs_charge_aeroport;
+  GtkWidget *label_arrivees_charge_aeroport;
+  GtkWidget *label_valeur_arrivees_charge_aeroport;
+  GtkWidget *label_capacite_charge_aeroport;
+  GtkWidget *label_valeur_capacite_charge_aeroport;
+  GtkWidget *label_charge_aeroport;
+  GtkWidget *progressbar_charge_aeroport;
   GtkWidget *label14;
   GtkWidget *notebook_admin;
   GtkWidget *fixed6;
@@ -61,6 +161,48 @@ create_window_main (void)
   GtkWidget *label16;
   GtkWidget *label17;
   GtkWidget *label18;
+  GtkWidget *fixed_aeroports_passager;
+  GtkWidget *image_fond_aeroports_passager;
+  GtkWidget *label_titre_aeroports_passager;
+  GtkWidget *label_soustitre_aeroports_passager;
+  GtkWidget *label_sec_recherche_aeroports_passager;
+  GtkWidget *combobox_critere_aeroports_passager;
+  GtkWidget *entry_recherche_aeroports_passager;
+  GtkWidget *label_statut_aeroports_passager;
+  GtkWidget *radiobutton_tous_aeroports_passager;
+  GSList *radiobutton_tous_aeroports_passager_group = NULL;
+  GtkWidget *radiobutton_ouverts_aeroports_passager;
+  GtkWidget *radiobutton_fermes_aeroports_passager;
+  GtkWidget *checkbutton_trier_nom_aeroports_passager;
+  GtkWidget *button_rechercher_aeroports_passager;
+  GtkWidget *alignment_button_rechercher_aeroports_passager;
+  GtkWidget *hbox_button_rechercher_aeroports_passager;
+  GtkWidget *image_button_rechercher_aeroports_passager;
+  GtkWidget *label_button_rechercher_aeroports_passager;
+  GtkWidget *scrolledwindow_aeroports_passager;
+  GtkWidget *treeview_aeroports_passager;
+  GtkWidget *label_sec_carte_aeroport;
+  GtkWidget *image_carte_aeroport;
+  GtkWidget *label_carte_nom_aeroport;
+  GtkWidget *label_valeur_carte_nom_aeroport;
+  GtkWidget *label_carte_ville_aeroport;
+  GtkWidget *label_valeur_carte_ville_aeroport;
+  GtkWidget *label_carte_pays_aeroport;
+  GtkWidget *label_valeur_carte_pays_aeroport;
+  GtkWidget *label_carte_statut_aeroport;
+  GtkWidget *label_valeur_carte_statut_aeroport;
+  GtkWidget *label_carte_departs_aeroport;
+  GtkWidget *label_valeur_carte_departs_aeroport;
+  GtkWidget *label_carte_arrivees_aeroport;
+  GtkWidget *label_valeur_carte_arrivees_aeroport;
+  GtkWidget *label_carte_affluence_aeroport;
+  GtkWidget *progressbar_affluence_aeroport;
+  GtkWidget *label_sec_vols_du_jour_aeroport;
+  GtkWidget *calendar_vols_du_jour_aeroport;
+  GtkWidget *label_jour_departs_aeroport;
+  GtkWidget *label_valeur_jour_departs_aeroport;
+  GtkWidget *label_jour_arrivees_aeroport;
+  GtkWidget *label_valeur_jour_arrivees_aeroport;
   GtkWidget *label19;
   GtkWidget *label3;
   GtkWidget *fixed7;
@@ -71,6 +213,9 @@ create_window_main (void)
   GtkWidget *label26;
   GtkWidget *label21;
   GtkWidget *label22;
+  GtkTooltips *tooltips;
+
+  tooltips = gtk_tooltips_new ();
 
   window_main = gtk_window_new (GTK_WINDOW_TOPLEVEL);
   gtk_window_set_title (GTK_WINDOW (window_main), _("carthage_airways"));
@@ -80,136 +225,697 @@ create_window_main (void)
   carthage_airways = gtk_fixed_new ();
   gtk_widget_show (carthage_airways);
   gtk_container_add (GTK_CONTAINER (window_main), carthage_airways);
+  gtk_widget_set_size_request (carthage_airways, 1018, 483);
+
+  fixed15 = gtk_fixed_new ();
+  gtk_widget_show (fixed15);
+  gtk_fixed_put (GTK_FIXED (carthage_airways), fixed15, 968, 384);
+  gtk_widget_set_size_request (fixed15, 50, 50);
 
   notebook_principal = gtk_notebook_new ();
   gtk_widget_show (notebook_principal);
-  gtk_fixed_put (GTK_FIXED (carthage_airways), notebook_principal, 40, 0);
-  gtk_widget_set_size_request (notebook_principal, 520, 440);
+  gtk_fixed_put (GTK_FIXED (carthage_airways), notebook_principal, 40, 8);
+  gtk_widget_set_size_request (notebook_principal, 520, 475);
 
-  fixed2 = gtk_fixed_new ();
-  gtk_widget_show (fixed2);
-  gtk_container_add (GTK_CONTAINER (notebook_principal), fixed2);
+  fixed2_0 = gtk_fixed_new ();
+  gtk_widget_show (fixed2_0);
+  gtk_container_add (GTK_CONTAINER (notebook_principal), fixed2_0);
 
-  alignment1 = gtk_alignment_new (1, 0.91, 1, 0.96);
-  gtk_widget_show (alignment1);
-  gtk_fixed_put (GTK_FIXED (fixed2), alignment1, 0, 0);
-  gtk_widget_set_size_request (alignment1, 520, 411);
+  alignment1_0 = gtk_alignment_new (1, 0.91, 1, 0.96);
+  gtk_widget_show (alignment1_0);
+  gtk_fixed_put (GTK_FIXED (fixed2_0), alignment1_0, 0, 0);
+  gtk_widget_set_size_request (alignment1_0, 520, 411);
 
-  vbox1 = gtk_vbox_new (FALSE, 0);
-  gtk_widget_show (vbox1);
-  gtk_container_add (GTK_CONTAINER (alignment1), vbox1);
-  gtk_widget_set_size_request (vbox1, 16, 48);
+  vbox1_1 = gtk_vbox_new (FALSE, 0);
+  gtk_widget_show (vbox1_1);
+  gtk_container_add (GTK_CONTAINER (alignment1_0), vbox1_1);
+  gtk_widget_set_size_request (vbox1_1, 16, 48);
 
-  auth_label_titre = gtk_label_new (_("Carthage Airways"));
-  gtk_widget_show (auth_label_titre);
-  gtk_box_pack_start (GTK_BOX (vbox1), auth_label_titre, FALSE, FALSE, 0);
-  gtk_widget_set_size_request (auth_label_titre, -1, 44);
+  auth_label_titre1 = gtk_label_new (_("<span foreground=\"#2563EB\"weight=\"bold\" size=\"xx-large\">Carthage Airways</span>"));
+  gtk_widget_show (auth_label_titre1);
+  gtk_box_pack_start (GTK_BOX (vbox1_1), auth_label_titre1, FALSE, FALSE, 0);
+  gtk_widget_set_size_request (auth_label_titre1, -1, 44);
+  gtk_label_set_use_markup (GTK_LABEL (auth_label_titre1), TRUE);
 
-  fixed3 = gtk_fixed_new ();
-  gtk_widget_show (fixed3);
-  gtk_box_pack_start (GTK_BOX (vbox1), fixed3, TRUE, TRUE, 0);
-  gtk_widget_set_size_request (fixed3, 288, 1);
+  fixed3_0 = gtk_fixed_new ();
+  gtk_widget_show (fixed3_0);
+  gtk_box_pack_start (GTK_BOX (vbox1_1), fixed3_0, TRUE, TRUE, 0);
+  gtk_widget_set_size_request (fixed3_0, 288, 1);
 
-  entry1 = gtk_entry_new ();
-  gtk_widget_show (entry1);
-  gtk_fixed_put (GTK_FIXED (fixed3), entry1, 128, 24);
-  gtk_widget_set_size_request (entry1, 160, 24);
-  gtk_entry_set_invisible_char (GTK_ENTRY (entry1), 8226);
+  entry1_0 = gtk_entry_new ();
+  gtk_widget_show (entry1_0);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), entry1_0, 160, 16);
+  gtk_widget_set_size_request (entry1_0, 160, 24);
+  gtk_entry_set_invisible_char (GTK_ENTRY (entry1_0), 8226);
 
-  entry2 = gtk_entry_new ();
-  gtk_widget_show (entry2);
-  gtk_fixed_put (GTK_FIXED (fixed3), entry2, 128, 64);
-  gtk_widget_set_size_request (entry2, 160, 27);
-  gtk_entry_set_invisible_char (GTK_ENTRY (entry2), 8226);
+  entry2_0 = gtk_entry_new ();
+  gtk_widget_show (entry2_0);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), entry2_0, 160, 64);
+  gtk_widget_set_size_request (entry2_0, 160, 27);
+  gtk_entry_set_invisible_char (GTK_ENTRY (entry2_0), 8226);
 
-  auth_entry_mdp = gtk_label_new (_("Mot de passe\n"));
-  gtk_widget_show (auth_entry_mdp);
-  gtk_fixed_put (GTK_FIXED (fixed3), auth_entry_mdp, 24, 72);
-  gtk_widget_set_size_request (auth_entry_mdp, 97, 16);
+  auth_label_erreur_1 = gtk_label_new ("");
+  gtk_widget_show (auth_label_erreur_1);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), auth_label_erreur_1, 192, 176);
+  gtk_widget_set_size_request (auth_label_erreur_1, 41, 17);
 
-  auth_entry_login = gtk_label_new (_("Login"));
-  gtk_widget_show (auth_entry_login);
-  gtk_fixed_put (GTK_FIXED (fixed3), auth_entry_login, 56, 32);
-  gtk_widget_set_size_request (auth_entry_login, 56, 16);
+  auth_btn_connexion_0 = gtk_button_new_with_mnemonic (_("Connexion"));
+  gtk_widget_show (auth_btn_connexion_0);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), auth_btn_connexion_0, 144, 128);
+  gtk_widget_set_size_request (auth_btn_connexion_0, 160, 40);
 
-  auth_label_erreur = gtk_label_new ("");
-  gtk_widget_show (auth_label_erreur);
-  gtk_fixed_put (GTK_FIXED (fixed3), auth_label_erreur, 192, 176);
-  gtk_widget_set_size_request (auth_label_erreur, 41, 17);
+  auth_entry_mdp_0 = gtk_label_new (_("<span foreground=\"#111827\"weight=\"bold\" size=\"large\">Mot de passe : </span>"));
+  gtk_widget_show (auth_entry_mdp_0);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), auth_entry_mdp_0, 8, 72);
+  gtk_widget_set_size_request (auth_entry_mdp_0, 152, 16);
+  gtk_label_set_use_markup (GTK_LABEL (auth_entry_mdp_0), TRUE);
 
-  auth_btn_connexion = gtk_button_new_with_mnemonic (_("Connexion"));
-  gtk_widget_show (auth_btn_connexion);
-  gtk_fixed_put (GTK_FIXED (fixed3), auth_btn_connexion, 144, 128);
-  gtk_widget_set_size_request (auth_btn_connexion, 160, 40);
+  auth_entry_login_0 = gtk_label_new (_("<span foreground=\"#111827\"weight=\"bold\" size=\"large\">Login : </span>"));
+  gtk_widget_show (auth_entry_login_0);
+  gtk_fixed_put (GTK_FIXED (fixed3_0), auth_entry_login_0, 24, 24);
+  gtk_widget_set_size_request (auth_entry_login_0, 56, 16);
+  gtk_label_set_use_markup (GTK_LABEL (auth_entry_login_0), TRUE);
 
-  fixed4 = gtk_fixed_new ();
-  gtk_widget_show (fixed4);
-  gtk_box_pack_start (GTK_BOX (vbox1), fixed4, FALSE, FALSE, 0);
-  gtk_widget_set_size_request (fixed4, -1, 0);
+  fixed4_0 = gtk_fixed_new ();
+  gtk_widget_show (fixed4_0);
+  gtk_box_pack_start (GTK_BOX (vbox1_1), fixed4_0, FALSE, FALSE, 0);
+  gtk_widget_set_size_request (fixed4_0, -1, 0);
 
-  auth_label_titre = gtk_label_new (_("label1"));
-  gtk_widget_show (auth_label_titre);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 0), auth_label_titre);
-  gtk_misc_set_alignment (GTK_MISC (auth_label_titre), 0.47, 0.5);
+  auth_label_titre_2 = gtk_label_new (_("label1"));
+  gtk_widget_show (auth_label_titre_2);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 0), auth_label_titre_2);
+  gtk_misc_set_alignment (GTK_MISC (auth_label_titre_2), 0.47, 0.5);
 
-  fixed5 = gtk_fixed_new ();
-  gtk_widget_show (fixed5);
-  gtk_container_add (GTK_CONTAINER (notebook_principal), fixed5);
+  fixed5_0 = gtk_fixed_new ();
+  gtk_widget_show (fixed5_0);
+  gtk_container_add (GTK_CONTAINER (notebook_principal), fixed5_0);
 
-  notebook2 = gtk_notebook_new ();
-  gtk_widget_show (notebook2);
-  gtk_fixed_put (GTK_FIXED (fixed5), notebook2, 0, 0);
-  gtk_widget_set_size_request (notebook2, 512, 440);
+  notebook2_0 = gtk_notebook_new ();
+  gtk_widget_show (notebook2_0);
+  gtk_fixed_put (GTK_FIXED (fixed5_0), notebook2_0, 0, 8);
+  gtk_widget_set_size_request (notebook2_0, 927, 757);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), empty_notebook_page);
 
   label9 = gtk_label_new (_("passager"));
   gtk_widget_show (label9);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 0), label9);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 0), label9);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), empty_notebook_page);
 
   label10 = gtk_label_new (_("Vols"));
   gtk_widget_show (label10);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 1), label10);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 1), label10);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), empty_notebook_page);
 
   label11 = gtk_label_new (_("R\303\251servation"));
   gtk_widget_show (label11);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 2), label11);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 2), label11);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), empty_notebook_page);
 
   label12 = gtk_label_new (_("Personnel "));
   gtk_widget_show (label12);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 3), label12);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 3), label12);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), empty_notebook_page);
 
   label13 = gtk_label_new (_("Avions"));
   gtk_widget_show (label13);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 4), label13);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 4), label13);
 
-  empty_notebook_page = gtk_vbox_new (FALSE, 0);
-  gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook2), empty_notebook_page);
+  fixed_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook2_0), fixed_aeroport);
+  gtk_widget_set_size_request (fixed_aeroport, 927, 757);
+
+  image_fond_aeroport = create_pixmap (window_main, "fond_aeroport.png");
+  gtk_widget_show (image_fond_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), image_fond_aeroport, 0, 0);
+  gtk_widget_set_size_request (image_fond_aeroport, 927, 757);
+
+  label_titre_aeroport = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"white\">Carthage Airways \342\200\224 Tour de contr\303\264le : a\303\251roports</span>"));
+  gtk_widget_show (label_titre_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_titre_aeroport, 16, 6);
+  gtk_widget_set_size_request (label_titre_aeroport, 800, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_titre_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_titre_aeroport), 0, 0.5);
+
+  label_soustitre_aeroport = gtk_label_new (_("<span size=\"small\" foreground=\"#dce9f8\">Ajouter, modifier, supprimer, rechercher un a\303\251roport et suivre sa charge</span>"));
+  gtk_widget_show (label_soustitre_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_soustitre_aeroport, 16, 31);
+  gtk_widget_set_size_request (label_soustitre_aeroport, 800, 16);
+  gtk_label_set_use_markup (GTK_LABEL (label_soustitre_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_soustitre_aeroport), 0, 0.5);
+
+  label_sec_fiche_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Fiche a\303\251roport</span>"));
+  gtk_widget_show (label_sec_fiche_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_sec_fiche_aeroport, 24, 63);
+  gtk_widget_set_size_request (label_sec_fiche_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_fiche_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_fiche_aeroport), 0, 0.5);
+
+  label_id_aeroport = gtk_label_new (_("<b>ID a\303\251roport :</b>"));
+  gtk_widget_show (label_id_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_id_aeroport, 20, 86);
+  gtk_widget_set_size_request (label_id_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_id_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_id_aeroport), 1, 0.5);
+
+  entry_id_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_id_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), entry_id_aeroport, 166, 86);
+  gtk_widget_set_size_request (entry_id_aeroport, 110, 26);
+  gtk_entry_set_max_length (GTK_ENTRY (entry_id_aeroport), 10);
+  gtk_entry_set_invisible_char (GTK_ENTRY (entry_id_aeroport), 8226);
+
+  label_code_iata_aeroport = gtk_label_new (_("<b>Code IATA :</b>"));
+  gtk_widget_show (label_code_iata_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_code_iata_aeroport, 20, 118);
+  gtk_widget_set_size_request (label_code_iata_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_code_iata_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_code_iata_aeroport), 1, 0.5);
+
+  entry_code_iata_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_code_iata_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), entry_code_iata_aeroport, 166, 118);
+  gtk_widget_set_size_request (entry_code_iata_aeroport, 110, 26);
+  gtk_tooltips_set_tip (tooltips, entry_code_iata_aeroport, _("3 lettres majuscules"), NULL);
+
+  label_nom_aeroport = gtk_label_new (_("<b>Nom :</b>"));
+  gtk_widget_show (label_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_nom_aeroport, 20, 150);
+  gtk_widget_set_size_request (label_nom_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_nom_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_nom_aeroport), 1, 0.5);
+
+  entry_nom_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), entry_nom_aeroport, 166, 150);
+  gtk_widget_set_size_request (entry_nom_aeroport, 270, 26);
+
+  label_ville_aeroport = gtk_label_new (_("<b>Ville :</b>"));
+  gtk_widget_show (label_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_ville_aeroport, 20, 182);
+  gtk_widget_set_size_request (label_ville_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_ville_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_ville_aeroport), 1, 0.5);
+
+  entry_ville_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), entry_ville_aeroport, 166, 182);
+  gtk_widget_set_size_request (entry_ville_aeroport, 270, 26);
+
+  label_pays_aeroport = gtk_label_new (_("<b>Pays :</b>"));
+  gtk_widget_show (label_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_pays_aeroport, 20, 214);
+  gtk_widget_set_size_request (label_pays_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_pays_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_pays_aeroport), 1, 0.5);
+
+  combobox_pays_aeroport = gtk_combo_box_new_text ();
+  gtk_widget_show (combobox_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), combobox_pays_aeroport, 166, 214);
+  gtk_widget_set_size_request (combobox_pays_aeroport, 270, 26);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Tunisie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Algerie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Maroc"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Libye"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Egypte"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("France"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Italie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Espagne"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Allemagne"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Belgique"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Suisse"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Royaume-Uni"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Turquie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Arabie-Saoudite"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Emirats-Arabes-Unis"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Qatar"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_pays_aeroport), _("Canada"));
+
+  label_statut_aeroport = gtk_label_new (_("<b>Statut :</b>"));
+  gtk_widget_show (label_statut_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_statut_aeroport, 20, 246);
+  gtk_widget_set_size_request (label_statut_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_statut_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_statut_aeroport), 1, 0.5);
+
+  radiobutton_ouvert_aeroport = gtk_radio_button_new_with_mnemonic (NULL, _("Ouvert"));
+  gtk_widget_show (radiobutton_ouvert_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), radiobutton_ouvert_aeroport, 166, 248);
+  gtk_widget_set_size_request (radiobutton_ouvert_aeroport, 90, 22);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (radiobutton_ouvert_aeroport), radiobutton_ouvert_aeroport_group);
+  radiobutton_ouvert_aeroport_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (radiobutton_ouvert_aeroport));
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (radiobutton_ouvert_aeroport), TRUE);
+
+  radiobutton_ferme_aeroport = gtk_radio_button_new_with_mnemonic (NULL, _("Ferm\303\251"));
+  gtk_widget_show (radiobutton_ferme_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), radiobutton_ferme_aeroport, 266, 248);
+  gtk_widget_set_size_request (radiobutton_ferme_aeroport, 90, 22);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (radiobutton_ferme_aeroport), radiobutton_ouvert_aeroport_group);
+  radiobutton_ouvert_aeroport_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (radiobutton_ferme_aeroport));
+
+  label_capacite_aeroport = gtk_label_new (_("<b>Capacit\303\251/jour :</b>"));
+  gtk_widget_show (label_capacite_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_capacite_aeroport, 20, 278);
+  gtk_widget_set_size_request (label_capacite_aeroport, 140, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_capacite_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_capacite_aeroport), 1, 0.5);
+
+  hscale_capacite_aeroport = gtk_hscale_new (GTK_ADJUSTMENT (gtk_adjustment_new (2000, 0, 10000, 50, 500, 0)));
+  gtk_widget_show (hscale_capacite_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), hscale_capacite_aeroport, 166, 278);
+  gtk_widget_set_size_request (hscale_capacite_aeroport, 180, 26);
+  gtk_scale_set_draw_value (GTK_SCALE (hscale_capacite_aeroport), FALSE);
+  gtk_scale_set_digits (GTK_SCALE (hscale_capacite_aeroport), 0);
+
+  spinbutton_capacite_aeroport_adj = gtk_adjustment_new (2000, 0, 10000, 50, 500, 0);
+  spinbutton_capacite_aeroport = gtk_spin_button_new (GTK_ADJUSTMENT (spinbutton_capacite_aeroport_adj), 1, 0);
+  gtk_widget_show (spinbutton_capacite_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), spinbutton_capacite_aeroport, 352, 278);
+  gtk_widget_set_size_request (spinbutton_capacite_aeroport, 84, 26);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinbutton_capacite_aeroport), TRUE);
+
+  button_ajouter_aeroport = gtk_button_new ();
+  gtk_widget_show (button_ajouter_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_ajouter_aeroport, 22, 330);
+  gtk_widget_set_size_request (button_ajouter_aeroport, 205, 32);
+
+  alignment_button_ajouter_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_ajouter_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_ajouter_aeroport), alignment_button_ajouter_aeroport);
+
+  hbox_button_ajouter_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_ajouter_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_ajouter_aeroport), hbox_button_ajouter_aeroport);
+
+  image_button_ajouter_aeroport = gtk_image_new_from_stock ("gtk-add", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_ajouter_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_ajouter_aeroport), image_button_ajouter_aeroport, FALSE, FALSE, 0);
+
+  label_button_ajouter_aeroport = gtk_label_new (_("Ajouter"));
+  gtk_widget_show (label_button_ajouter_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_ajouter_aeroport), label_button_ajouter_aeroport, FALSE, FALSE, 0);
+
+  button_modifier_aeroport = gtk_button_new ();
+  gtk_widget_show (button_modifier_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_modifier_aeroport, 233, 330);
+  gtk_widget_set_size_request (button_modifier_aeroport, 203, 32);
+
+  alignment_button_modifier_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_modifier_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_modifier_aeroport), alignment_button_modifier_aeroport);
+
+  hbox_button_modifier_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_modifier_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_modifier_aeroport), hbox_button_modifier_aeroport);
+
+  image_button_modifier_aeroport = gtk_image_new_from_stock ("gtk-edit", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_modifier_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_modifier_aeroport), image_button_modifier_aeroport, FALSE, FALSE, 0);
+
+  label_button_modifier_aeroport = gtk_label_new (_("Modifier"));
+  gtk_widget_show (label_button_modifier_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_modifier_aeroport), label_button_modifier_aeroport, FALSE, FALSE, 0);
+
+  button_supprimer_aeroport = gtk_button_new ();
+  gtk_widget_show (button_supprimer_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_supprimer_aeroport, 22, 368);
+  gtk_widget_set_size_request (button_supprimer_aeroport, 205, 32);
+
+  alignment_button_supprimer_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_supprimer_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_supprimer_aeroport), alignment_button_supprimer_aeroport);
+
+  hbox_button_supprimer_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_supprimer_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_supprimer_aeroport), hbox_button_supprimer_aeroport);
+
+  image_button_supprimer_aeroport = gtk_image_new_from_stock ("gtk-delete", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_supprimer_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_supprimer_aeroport), image_button_supprimer_aeroport, FALSE, FALSE, 0);
+
+  label_button_supprimer_aeroport = gtk_label_new (_("Supprimer"));
+  gtk_widget_show (label_button_supprimer_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_supprimer_aeroport), label_button_supprimer_aeroport, FALSE, FALSE, 0);
+
+  button_vider_aeroport = gtk_button_new ();
+  gtk_widget_show (button_vider_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_vider_aeroport, 233, 368);
+  gtk_widget_set_size_request (button_vider_aeroport, 203, 32);
+
+  alignment_button_vider_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_vider_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_vider_aeroport), alignment_button_vider_aeroport);
+
+  hbox_button_vider_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_vider_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_vider_aeroport), hbox_button_vider_aeroport);
+
+  image_button_vider_aeroport = gtk_image_new_from_stock ("gtk-clear", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_vider_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_vider_aeroport), image_button_vider_aeroport, FALSE, FALSE, 0);
+
+  label_button_vider_aeroport = gtk_label_new (_("Vider"));
+  gtk_widget_show (label_button_vider_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_vider_aeroport), label_button_vider_aeroport, FALSE, FALSE, 0);
+
+  label_sec_statistiques_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Statistiques</span>"));
+  gtk_widget_show (label_sec_statistiques_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_sec_statistiques_aeroport, 24, 417);
+  gtk_widget_set_size_request (label_sec_statistiques_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_statistiques_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_statistiques_aeroport), 0, 0.5);
+
+  button_calculer_statistiques_aeroport = gtk_button_new ();
+  gtk_widget_show (button_calculer_statistiques_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_calculer_statistiques_aeroport, 290, 415);
+  gtk_widget_set_size_request (button_calculer_statistiques_aeroport, 146, 28);
+
+  alignment_button_calculer_statistiques_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_calculer_statistiques_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_calculer_statistiques_aeroport), alignment_button_calculer_statistiques_aeroport);
+
+  hbox_button_calculer_statistiques_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_calculer_statistiques_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_calculer_statistiques_aeroport), hbox_button_calculer_statistiques_aeroport);
+
+  image_button_calculer_statistiques_aeroport = gtk_image_new_from_stock ("gtk-execute", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_calculer_statistiques_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_calculer_statistiques_aeroport), image_button_calculer_statistiques_aeroport, FALSE, FALSE, 0);
+
+  label_button_calculer_statistiques_aeroport = gtk_label_new (_("Calculer"));
+  gtk_widget_show (label_button_calculer_statistiques_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_calculer_statistiques_aeroport), label_button_calculer_statistiques_aeroport, FALSE, FALSE, 0);
+
+  scrolledwindow_statistiques_aeroport = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (scrolledwindow_statistiques_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), scrolledwindow_statistiques_aeroport, 24, 450);
+  gtk_widget_set_size_request (scrolledwindow_statistiques_aeroport, 410, 285);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolledwindow_statistiques_aeroport), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (scrolledwindow_statistiques_aeroport), GTK_SHADOW_IN);
+
+  treeview_statistiques_aeroport = gtk_tree_view_new ();
+  gtk_widget_show (treeview_statistiques_aeroport);
+  gtk_container_add (GTK_CONTAINER (scrolledwindow_statistiques_aeroport), treeview_statistiques_aeroport);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (treeview_statistiques_aeroport), TRUE);
+
+  label_sec_recherche_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Recherche par crit\303\250re</span>"));
+  gtk_widget_show (label_sec_recherche_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_sec_recherche_aeroport, 464, 63);
+  gtk_widget_set_size_request (label_sec_recherche_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_recherche_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_recherche_aeroport), 0, 0.5);
+
+  notebook_recherche_aeroport = gtk_notebook_new ();
+  gtk_widget_show (notebook_recherche_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), notebook_recherche_aeroport, 464, 84);
+  gtk_widget_set_size_request (notebook_recherche_aeroport, 439, 76);
+
+  fixed_critere_id_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_critere_id_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook_recherche_aeroport), fixed_critere_id_aeroport);
+
+  label_critere_id_aeroport = gtk_label_new (_("<b>ID a\303\251roport :</b>"));
+  gtk_widget_show (label_critere_id_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_id_aeroport), label_critere_id_aeroport, 8, 10);
+  gtk_widget_set_size_request (label_critere_id_aeroport, 110, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_id_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_id_aeroport), 1, 0.5);
+
+  entry_critere_id_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_critere_id_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_id_aeroport), entry_critere_id_aeroport, 124, 10);
+  gtk_widget_set_size_request (entry_critere_id_aeroport, 120, 26);
+  gtk_entry_set_max_length (GTK_ENTRY (entry_critere_id_aeroport), 10);
+  gtk_entry_set_invisible_char (GTK_ENTRY (entry_critere_id_aeroport), 8226);
+
+  label_onglet_recherche_aeroport_1 = gtk_label_new (_("ID"));
+  gtk_widget_show (label_onglet_recherche_aeroport_1);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_recherche_aeroport), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_recherche_aeroport), 0), label_onglet_recherche_aeroport_1);
+
+  fixed_critere_code_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_critere_code_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook_recherche_aeroport), fixed_critere_code_aeroport);
+
+  label_critere_code_aeroport = gtk_label_new (_("<b>Code IATA :</b>"));
+  gtk_widget_show (label_critere_code_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_code_aeroport), label_critere_code_aeroport, 8, 10);
+  gtk_widget_set_size_request (label_critere_code_aeroport, 110, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_code_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_code_aeroport), 1, 0.5);
+
+  entry_critere_code_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_critere_code_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_code_aeroport), entry_critere_code_aeroport, 124, 10);
+  gtk_widget_set_size_request (entry_critere_code_aeroport, 220, 26);
+
+  label_onglet_recherche_aeroport_2 = gtk_label_new (_("Code"));
+  gtk_widget_show (label_onglet_recherche_aeroport_2);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_recherche_aeroport), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_recherche_aeroport), 1), label_onglet_recherche_aeroport_2);
+
+  fixed_critere_nom_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_critere_nom_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook_recherche_aeroport), fixed_critere_nom_aeroport);
+
+  label_critere_nom_aeroport = gtk_label_new (_("<b>Nom :</b>"));
+  gtk_widget_show (label_critere_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_nom_aeroport), label_critere_nom_aeroport, 8, 10);
+  gtk_widget_set_size_request (label_critere_nom_aeroport, 110, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_nom_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_nom_aeroport), 1, 0.5);
+
+  entry_critere_nom_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_critere_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_nom_aeroport), entry_critere_nom_aeroport, 124, 10);
+  gtk_widget_set_size_request (entry_critere_nom_aeroport, 220, 26);
+
+  label_onglet_recherche_aeroport_3 = gtk_label_new (_("Nom"));
+  gtk_widget_show (label_onglet_recherche_aeroport_3);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_recherche_aeroport), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_recherche_aeroport), 2), label_onglet_recherche_aeroport_3);
+
+  fixed_critere_ville_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_critere_ville_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook_recherche_aeroport), fixed_critere_ville_aeroport);
+
+  label_critere_ville_aeroport = gtk_label_new (_("<b>Ville :</b>"));
+  gtk_widget_show (label_critere_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_ville_aeroport), label_critere_ville_aeroport, 8, 10);
+  gtk_widget_set_size_request (label_critere_ville_aeroport, 110, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_ville_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_ville_aeroport), 1, 0.5);
+
+  entry_critere_ville_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_critere_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_ville_aeroport), entry_critere_ville_aeroport, 124, 10);
+  gtk_widget_set_size_request (entry_critere_ville_aeroport, 220, 26);
+
+  label_onglet_recherche_aeroport_4 = gtk_label_new (_("Ville"));
+  gtk_widget_show (label_onglet_recherche_aeroport_4);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_recherche_aeroport), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_recherche_aeroport), 3), label_onglet_recherche_aeroport_4);
+
+  fixed_critere_multi_aeroport = gtk_fixed_new ();
+  gtk_widget_show (fixed_critere_multi_aeroport);
+  gtk_container_add (GTK_CONTAINER (notebook_recherche_aeroport), fixed_critere_multi_aeroport);
+
+  label_critere_multi_ville_aeroport = gtk_label_new (_("<b>Ville :</b>"));
+  gtk_widget_show (label_critere_multi_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_multi_aeroport), label_critere_multi_ville_aeroport, 6, 10);
+  gtk_widget_set_size_request (label_critere_multi_ville_aeroport, 52, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_multi_ville_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_multi_ville_aeroport), 1, 0.5);
+
+  entry_critere_multi_ville_aeroport = gtk_entry_new ();
+  gtk_widget_show (entry_critere_multi_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_multi_aeroport), entry_critere_multi_ville_aeroport, 62, 10);
+  gtk_widget_set_size_request (entry_critere_multi_ville_aeroport, 140, 26);
+
+  label_critere_multi_pays_aeroport = gtk_label_new (_("<b>Pays :</b>"));
+  gtk_widget_show (label_critere_multi_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_multi_aeroport), label_critere_multi_pays_aeroport, 210, 10);
+  gtk_widget_set_size_request (label_critere_multi_pays_aeroport, 52, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_critere_multi_pays_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_critere_multi_pays_aeroport), 1, 0.5);
+
+  combobox_critere_multi_pays_aeroport = gtk_combo_box_new_text ();
+  gtk_widget_show (combobox_critere_multi_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_critere_multi_aeroport), combobox_critere_multi_pays_aeroport, 266, 10);
+  gtk_widget_set_size_request (combobox_critere_multi_pays_aeroport, 160, 26);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Tous"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Tunisie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Algerie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Maroc"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Libye"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Egypte"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("France"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Italie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Espagne"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Allemagne"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Belgique"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Suisse"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Royaume-Uni"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Turquie"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Arabie-Saoudite"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Emirats-Arabes-Unis"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Qatar"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_multi_pays_aeroport), _("Canada"));
+
+  label_onglet_recherche_aeroport_5 = gtk_label_new (_("Multicrit\303\250res"));
+  gtk_widget_show (label_onglet_recherche_aeroport_5);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_recherche_aeroport), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_recherche_aeroport), 4), label_onglet_recherche_aeroport_5);
+
+  checkbutton_ouverts_aeroport = gtk_check_button_new_with_mnemonic (_("Seulement les ouverts"));
+  gtk_widget_show (checkbutton_ouverts_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), checkbutton_ouverts_aeroport, 464, 166);
+  gtk_widget_set_size_request (checkbutton_ouverts_aeroport, 180, 22);
+
+  checkbutton_trier_nom_aeroport = gtk_check_button_new_with_mnemonic (_("Trier par nom"));
+  gtk_widget_show (checkbutton_trier_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), checkbutton_trier_nom_aeroport, 652, 166);
+  gtk_widget_set_size_request (checkbutton_trier_nom_aeroport, 140, 22);
+
+  button_rechercher_aeroport = gtk_button_new ();
+  gtk_widget_show (button_rechercher_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_rechercher_aeroport, 464, 194);
+  gtk_widget_set_size_request (button_rechercher_aeroport, 214, 32);
+
+  alignment_button_rechercher_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_rechercher_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_rechercher_aeroport), alignment_button_rechercher_aeroport);
+
+  hbox_button_rechercher_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_rechercher_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_rechercher_aeroport), hbox_button_rechercher_aeroport);
+
+  image_button_rechercher_aeroport = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_rechercher_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_rechercher_aeroport), image_button_rechercher_aeroport, FALSE, FALSE, 0);
+
+  label_button_rechercher_aeroport = gtk_label_new (_("Rechercher"));
+  gtk_widget_show (label_button_rechercher_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_rechercher_aeroport), label_button_rechercher_aeroport, FALSE, FALSE, 0);
+
+  button_tout_afficher_aeroport = gtk_button_new ();
+  gtk_widget_show (button_tout_afficher_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), button_tout_afficher_aeroport, 686, 194);
+  gtk_widget_set_size_request (button_tout_afficher_aeroport, 217, 32);
+
+  alignment_button_tout_afficher_aeroport = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_tout_afficher_aeroport);
+  gtk_container_add (GTK_CONTAINER (button_tout_afficher_aeroport), alignment_button_tout_afficher_aeroport);
+
+  hbox_button_tout_afficher_aeroport = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_tout_afficher_aeroport);
+  gtk_container_add (GTK_CONTAINER (alignment_button_tout_afficher_aeroport), hbox_button_tout_afficher_aeroport);
+
+  image_button_tout_afficher_aeroport = gtk_image_new_from_stock ("gtk-refresh", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_tout_afficher_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_tout_afficher_aeroport), image_button_tout_afficher_aeroport, FALSE, FALSE, 0);
+
+  label_button_tout_afficher_aeroport = gtk_label_new (_("Tout afficher"));
+  gtk_widget_show (label_button_tout_afficher_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_button_tout_afficher_aeroport), label_button_tout_afficher_aeroport, FALSE, FALSE, 0);
+
+  scrolledwindow_aeroport = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (scrolledwindow_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), scrolledwindow_aeroport, 454, 240);
+  gtk_widget_set_size_request (scrolledwindow_aeroport, 459, 200);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolledwindow_aeroport), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (scrolledwindow_aeroport), GTK_SHADOW_IN);
+
+  treeview_aeroport = gtk_tree_view_new ();
+  gtk_widget_show (treeview_aeroport);
+  gtk_container_add (GTK_CONTAINER (scrolledwindow_aeroport), treeview_aeroport);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (treeview_aeroport), TRUE);
+
+  label_sec_charge_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Charge journali\303\250re</span>"));
+  gtk_widget_show (label_sec_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_sec_charge_aeroport, 464, 451);
+  gtk_widget_set_size_request (label_sec_charge_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_charge_aeroport), 0, 0.5);
+
+  calendar_charge_aeroport = gtk_calendar_new ();
+  gtk_widget_show (calendar_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), calendar_charge_aeroport, 464, 474);
+  gtk_widget_set_size_request (calendar_charge_aeroport, 232, 260);
+  gtk_calendar_display_options (GTK_CALENDAR (calendar_charge_aeroport),
+                                GTK_CALENDAR_SHOW_HEADING
+                                | GTK_CALENDAR_SHOW_DAY_NAMES);
+
+  label_departs_charge_aeroport = gtk_label_new (_("<b>D\303\251parts :</b>"));
+  gtk_widget_show (label_departs_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_departs_charge_aeroport, 708, 484);
+  gtk_widget_set_size_request (label_departs_charge_aeroport, 90, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_departs_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_departs_charge_aeroport), 0, 0.5);
+
+  label_valeur_departs_charge_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_departs_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_valeur_departs_charge_aeroport, 800, 484);
+  gtk_widget_set_size_request (label_valeur_departs_charge_aeroport, 106, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_departs_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_departs_charge_aeroport), 0, 0.5);
+
+  label_arrivees_charge_aeroport = gtk_label_new (_("<b>Arriv\303\251es :</b>"));
+  gtk_widget_show (label_arrivees_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_arrivees_charge_aeroport, 708, 518);
+  gtk_widget_set_size_request (label_arrivees_charge_aeroport, 90, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_arrivees_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_arrivees_charge_aeroport), 0, 0.5);
+
+  label_valeur_arrivees_charge_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_arrivees_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_valeur_arrivees_charge_aeroport, 800, 518);
+  gtk_widget_set_size_request (label_valeur_arrivees_charge_aeroport, 106, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_arrivees_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_arrivees_charge_aeroport), 0, 0.5);
+
+  label_capacite_charge_aeroport = gtk_label_new (_("<b>Capacit\303\251 :</b>"));
+  gtk_widget_show (label_capacite_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_capacite_charge_aeroport, 708, 552);
+  gtk_widget_set_size_request (label_capacite_charge_aeroport, 90, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_capacite_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_capacite_charge_aeroport), 0, 0.5);
+
+  label_valeur_capacite_charge_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_capacite_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_valeur_capacite_charge_aeroport, 800, 552);
+  gtk_widget_set_size_request (label_valeur_capacite_charge_aeroport, 106, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_capacite_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_capacite_charge_aeroport), 0, 0.5);
+
+  label_charge_aeroport = gtk_label_new (_("<b>Charge :</b>"));
+  gtk_widget_show (label_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), label_charge_aeroport, 708, 586);
+  gtk_widget_set_size_request (label_charge_aeroport, 90, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_charge_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_charge_aeroport), 0, 0.5);
+
+  progressbar_charge_aeroport = gtk_progress_bar_new ();
+  gtk_widget_show (progressbar_charge_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroport), progressbar_charge_aeroport, 708, 616);
+  gtk_widget_set_size_request (progressbar_charge_aeroport, 198, 20);
 
   label14 = gtk_label_new (_("A\303\251roport"));
   gtk_widget_show (label14);
-  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2), 5), label14);
+  gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook2_0), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook2_0), 5), label14);
+  gtk_widget_set_size_request (label14, 90, 22);
 
-  notebook_admin = gtk_label_new (_("labe2"));
+  notebook_admin = gtk_label_new (_("admin"));
   gtk_widget_show (notebook_admin);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 1), notebook_admin);
 
@@ -220,7 +926,7 @@ create_window_main (void)
   notebook3 = gtk_notebook_new ();
   gtk_widget_show (notebook3);
   gtk_fixed_put (GTK_FIXED (fixed6), notebook3, 0, 0);
-  gtk_widget_set_size_request (notebook3, 512, 408);
+  gtk_widget_set_size_request (notebook3, 900, 660);
 
   empty_notebook_page = gtk_vbox_new (FALSE, 0);
   gtk_widget_show (empty_notebook_page);
@@ -254,15 +960,274 @@ create_window_main (void)
   gtk_widget_show (label18);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook3), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook3), 3), label18);
 
-  empty_notebook_page = gtk_vbox_new (FALSE, 0);
-  gtk_widget_show (empty_notebook_page);
-  gtk_container_add (GTK_CONTAINER (notebook3), empty_notebook_page);
+  fixed_aeroports_passager = gtk_fixed_new ();
+  gtk_widget_show (fixed_aeroports_passager);
+  gtk_container_add (GTK_CONTAINER (notebook3), fixed_aeroports_passager);
+  gtk_widget_set_size_request (fixed_aeroports_passager, 900, 660);
+
+  image_fond_aeroports_passager = create_pixmap (window_main, "fond_aeroports_passager.png");
+  gtk_widget_show (image_fond_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), image_fond_aeroports_passager, 0, 0);
+  gtk_widget_set_size_request (image_fond_aeroports_passager, 900, 660);
+
+  label_titre_aeroports_passager = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"white\">Carthage Airways \342\200\224 Salle d'embarquement : guide des a\303\251roports</span>"));
+  gtk_widget_show (label_titre_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_titre_aeroports_passager, 16, 6);
+  gtk_widget_set_size_request (label_titre_aeroports_passager, 800, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_titre_aeroports_passager), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_titre_aeroports_passager), 0, 0.5);
+
+  label_soustitre_aeroports_passager = gtk_label_new (_("<span size=\"small\" foreground=\"#dce9f8\">Trouver un a\303\251roport et voir ses vols du jour</span>"));
+  gtk_widget_show (label_soustitre_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_soustitre_aeroports_passager, 16, 31);
+  gtk_widget_set_size_request (label_soustitre_aeroports_passager, 800, 16);
+  gtk_label_set_use_markup (GTK_LABEL (label_soustitre_aeroports_passager), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_soustitre_aeroports_passager), 0, 0.5);
+
+  label_sec_recherche_aeroports_passager = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Je cherche</span>"));
+  gtk_widget_show (label_sec_recherche_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_sec_recherche_aeroports_passager, 24, 63);
+  gtk_widget_set_size_request (label_sec_recherche_aeroports_passager, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_recherche_aeroports_passager), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_recherche_aeroports_passager), 0, 0.5);
+
+  combobox_critere_aeroports_passager = gtk_combo_box_new_text ();
+  gtk_widget_show (combobox_critere_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), combobox_critere_aeroports_passager, 24, 86);
+  gtk_widget_set_size_request (combobox_critere_aeroports_passager, 120, 26);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_aeroports_passager), _("Pays"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_aeroports_passager), _("Ville"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_aeroports_passager), _("Nom"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combobox_critere_aeroports_passager), _("Code IATA"));
+
+  entry_recherche_aeroports_passager = gtk_entry_new ();
+  gtk_widget_show (entry_recherche_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), entry_recherche_aeroports_passager, 150, 86);
+  gtk_widget_set_size_request (entry_recherche_aeroports_passager, 284, 26);
+
+  label_statut_aeroports_passager = gtk_label_new (_("<b>Statut :</b>"));
+  gtk_widget_show (label_statut_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_statut_aeroports_passager, 24, 120);
+  gtk_widget_set_size_request (label_statut_aeroports_passager, 62, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_statut_aeroports_passager), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_statut_aeroports_passager), 0, 0.5);
+
+  radiobutton_tous_aeroports_passager = gtk_radio_button_new_with_mnemonic (NULL, _("Tous"));
+  gtk_widget_show (radiobutton_tous_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), radiobutton_tous_aeroports_passager, 88, 122);
+  gtk_widget_set_size_request (radiobutton_tous_aeroports_passager, 60, 22);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (radiobutton_tous_aeroports_passager), radiobutton_tous_aeroports_passager_group);
+  radiobutton_tous_aeroports_passager_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (radiobutton_tous_aeroports_passager));
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (radiobutton_tous_aeroports_passager), TRUE);
+
+  radiobutton_ouverts_aeroports_passager = gtk_radio_button_new_with_mnemonic (NULL, _("Ouverts"));
+  gtk_widget_show (radiobutton_ouverts_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), radiobutton_ouverts_aeroports_passager, 150, 122);
+  gtk_widget_set_size_request (radiobutton_ouverts_aeroports_passager, 82, 22);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (radiobutton_ouverts_aeroports_passager), radiobutton_tous_aeroports_passager_group);
+  radiobutton_tous_aeroports_passager_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (radiobutton_ouverts_aeroports_passager));
+
+  radiobutton_fermes_aeroports_passager = gtk_radio_button_new_with_mnemonic (NULL, _("Ferm\303\251s"));
+  gtk_widget_show (radiobutton_fermes_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), radiobutton_fermes_aeroports_passager, 234, 122);
+  gtk_widget_set_size_request (radiobutton_fermes_aeroports_passager, 80, 22);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (radiobutton_fermes_aeroports_passager), radiobutton_tous_aeroports_passager_group);
+  radiobutton_tous_aeroports_passager_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (radiobutton_fermes_aeroports_passager));
+
+  checkbutton_trier_nom_aeroports_passager = gtk_check_button_new_with_mnemonic (_("Trier par nom"));
+  gtk_widget_show (checkbutton_trier_nom_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), checkbutton_trier_nom_aeroports_passager, 24, 154);
+  gtk_widget_set_size_request (checkbutton_trier_nom_aeroports_passager, 150, 22);
+
+  button_rechercher_aeroports_passager = gtk_button_new ();
+  gtk_widget_show (button_rechercher_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), button_rechercher_aeroports_passager, 296, 150);
+  gtk_widget_set_size_request (button_rechercher_aeroports_passager, 138, 32);
+
+  alignment_button_rechercher_aeroports_passager = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignment_button_rechercher_aeroports_passager);
+  gtk_container_add (GTK_CONTAINER (button_rechercher_aeroports_passager), alignment_button_rechercher_aeroports_passager);
+
+  hbox_button_rechercher_aeroports_passager = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (hbox_button_rechercher_aeroports_passager);
+  gtk_container_add (GTK_CONTAINER (alignment_button_rechercher_aeroports_passager), hbox_button_rechercher_aeroports_passager);
+
+  image_button_rechercher_aeroports_passager = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (image_button_rechercher_aeroports_passager);
+  gtk_box_pack_start (GTK_BOX (hbox_button_rechercher_aeroports_passager), image_button_rechercher_aeroports_passager, FALSE, FALSE, 0);
+
+  label_button_rechercher_aeroports_passager = gtk_label_new (_("Rechercher"));
+  gtk_widget_show (label_button_rechercher_aeroports_passager);
+  gtk_box_pack_start (GTK_BOX (hbox_button_rechercher_aeroports_passager), label_button_rechercher_aeroports_passager, FALSE, FALSE, 0);
+
+  scrolledwindow_aeroports_passager = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (scrolledwindow_aeroports_passager);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), scrolledwindow_aeroports_passager, 14, 196);
+  gtk_widget_set_size_request (scrolledwindow_aeroports_passager, 430, 452);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (scrolledwindow_aeroports_passager), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (scrolledwindow_aeroports_passager), GTK_SHADOW_IN);
+
+  treeview_aeroports_passager = gtk_tree_view_new ();
+  gtk_widget_show (treeview_aeroports_passager);
+  gtk_container_add (GTK_CONTAINER (scrolledwindow_aeroports_passager), treeview_aeroports_passager);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (treeview_aeroports_passager), TRUE);
+
+  label_sec_carte_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Carte d'a\303\251roport</span>"));
+  gtk_widget_show (label_sec_carte_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_sec_carte_aeroport, 464, 63);
+  gtk_widget_set_size_request (label_sec_carte_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_carte_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_carte_aeroport), 0, 0.5);
+
+  image_carte_aeroport = gtk_image_new_from_stock ("gtk-home", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (image_carte_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), image_carte_aeroport, 466, 92);
+  gtk_widget_set_size_request (image_carte_aeroport, 64, 64);
+
+  label_carte_nom_aeroport = gtk_label_new (_("<b>Nom :</b>"));
+  gtk_widget_show (label_carte_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_nom_aeroport, 540, 84);
+  gtk_widget_set_size_request (label_carte_nom_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_nom_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_nom_aeroport), 0, 0.5);
+
+  label_valeur_carte_nom_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_carte_nom_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_nom_aeroport, 674, 84);
+  gtk_widget_set_size_request (label_valeur_carte_nom_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_nom_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_nom_aeroport), 0, 0.5);
+
+  label_carte_ville_aeroport = gtk_label_new (_("<b>Ville :</b>"));
+  gtk_widget_show (label_carte_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_ville_aeroport, 540, 112);
+  gtk_widget_set_size_request (label_carte_ville_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_ville_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_ville_aeroport), 0, 0.5);
+
+  label_valeur_carte_ville_aeroport = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (label_valeur_carte_ville_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_ville_aeroport, 674, 112);
+  gtk_widget_set_size_request (label_valeur_carte_ville_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_ville_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_ville_aeroport), 0, 0.5);
+
+  label_carte_pays_aeroport = gtk_label_new (_("<b>Pays :</b>"));
+  gtk_widget_show (label_carte_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_pays_aeroport, 540, 140);
+  gtk_widget_set_size_request (label_carte_pays_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_pays_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_pays_aeroport), 0, 0.5);
+
+  label_valeur_carte_pays_aeroport = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (label_valeur_carte_pays_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_pays_aeroport, 674, 140);
+  gtk_widget_set_size_request (label_valeur_carte_pays_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_pays_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_pays_aeroport), 0, 0.5);
+
+  label_carte_statut_aeroport = gtk_label_new (_("<b>Statut :</b>"));
+  gtk_widget_show (label_carte_statut_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_statut_aeroport, 540, 168);
+  gtk_widget_set_size_request (label_carte_statut_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_statut_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_statut_aeroport), 0, 0.5);
+
+  label_valeur_carte_statut_aeroport = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (label_valeur_carte_statut_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_statut_aeroport, 674, 168);
+  gtk_widget_set_size_request (label_valeur_carte_statut_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_statut_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_statut_aeroport), 0, 0.5);
+
+  label_carte_departs_aeroport = gtk_label_new (_("<b>Vols au d\303\251part :</b>"));
+  gtk_widget_show (label_carte_departs_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_departs_aeroport, 540, 196);
+  gtk_widget_set_size_request (label_carte_departs_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_departs_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_departs_aeroport), 0, 0.5);
+
+  label_valeur_carte_departs_aeroport = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (label_valeur_carte_departs_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_departs_aeroport, 674, 196);
+  gtk_widget_set_size_request (label_valeur_carte_departs_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_departs_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_departs_aeroport), 0, 0.5);
+
+  label_carte_arrivees_aeroport = gtk_label_new (_("<b>Vols \303\240 l'arriv\303\251e :</b>"));
+  gtk_widget_show (label_carte_arrivees_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_arrivees_aeroport, 540, 224);
+  gtk_widget_set_size_request (label_carte_arrivees_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_arrivees_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_arrivees_aeroport), 0, 0.5);
+
+  label_valeur_carte_arrivees_aeroport = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (label_valeur_carte_arrivees_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_carte_arrivees_aeroport, 674, 224);
+  gtk_widget_set_size_request (label_valeur_carte_arrivees_aeroport, 204, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_carte_arrivees_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_carte_arrivees_aeroport), 0, 0.5);
+
+  label_carte_affluence_aeroport = gtk_label_new (_("<b>Affluence :</b>"));
+  gtk_widget_show (label_carte_affluence_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_carte_affluence_aeroport, 540, 254);
+  gtk_widget_set_size_request (label_carte_affluence_aeroport, 132, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_carte_affluence_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_carte_affluence_aeroport), 0, 0.5);
+
+  progressbar_affluence_aeroport = gtk_progress_bar_new ();
+  gtk_widget_show (progressbar_affluence_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), progressbar_affluence_aeroport, 674, 257);
+  gtk_widget_set_size_request (progressbar_affluence_aeroport, 204, 20);
+
+  label_sec_vols_du_jour_aeroport = gtk_label_new (_("<span weight=\"bold\" foreground=\"#1f4f96\">Vols du jour</span>"));
+  gtk_widget_show (label_sec_vols_du_jour_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_sec_vols_du_jour_aeroport, 464, 301);
+  gtk_widget_set_size_request (label_sec_vols_du_jour_aeroport, 300, 18);
+  gtk_label_set_use_markup (GTK_LABEL (label_sec_vols_du_jour_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_sec_vols_du_jour_aeroport), 0, 0.5);
+
+  calendar_vols_du_jour_aeroport = gtk_calendar_new ();
+  gtk_widget_show (calendar_vols_du_jour_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), calendar_vols_du_jour_aeroport, 464, 322);
+  gtk_widget_set_size_request (calendar_vols_du_jour_aeroport, 262, 316);
+  gtk_calendar_display_options (GTK_CALENDAR (calendar_vols_du_jour_aeroport),
+                                GTK_CALENDAR_SHOW_HEADING
+                                | GTK_CALENDAR_SHOW_DAY_NAMES);
+
+  label_jour_departs_aeroport = gtk_label_new (_("<b>D\303\251parts :</b>"));
+  gtk_widget_show (label_jour_departs_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_jour_departs_aeroport, 736, 340);
+  gtk_widget_set_size_request (label_jour_departs_aeroport, 84, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_jour_departs_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_jour_departs_aeroport), 0, 0.5);
+
+  label_valeur_jour_departs_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_jour_departs_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_jour_departs_aeroport, 822, 340);
+  gtk_widget_set_size_request (label_valeur_jour_departs_aeroport, 58, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_jour_departs_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_jour_departs_aeroport), 0, 0.5);
+
+  label_jour_arrivees_aeroport = gtk_label_new (_("<b>Arriv\303\251es :</b>"));
+  gtk_widget_show (label_jour_arrivees_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_jour_arrivees_aeroport, 736, 374);
+  gtk_widget_set_size_request (label_jour_arrivees_aeroport, 84, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_jour_arrivees_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_jour_arrivees_aeroport), 0, 0.5);
+
+  label_valeur_jour_arrivees_aeroport = gtk_label_new (_("<b>\342\200\224</b>"));
+  gtk_widget_show (label_valeur_jour_arrivees_aeroport);
+  gtk_fixed_put (GTK_FIXED (fixed_aeroports_passager), label_valeur_jour_arrivees_aeroport, 822, 374);
+  gtk_widget_set_size_request (label_valeur_jour_arrivees_aeroport, 58, 26);
+  gtk_label_set_use_markup (GTK_LABEL (label_valeur_jour_arrivees_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_valeur_jour_arrivees_aeroport), 0, 0.5);
 
   label19 = gtk_label_new (_("A\303\251roports"));
   gtk_widget_show (label19);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook3), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook3), 4), label19);
 
-  label3 = gtk_label_new (_("label3"));
+  label3 = gtk_label_new (_("passager"));
   gtk_widget_show (label3);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 2), label3);
 
@@ -307,7 +1272,7 @@ create_window_main (void)
   gtk_widget_show (label26);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook4), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook4), 3), label26);
 
-  label21 = gtk_label_new (_("label4"));
+  label21 = gtk_label_new (_("personnel"));
   gtk_widget_show (label21);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 3), label21);
 
@@ -319,30 +1284,159 @@ create_window_main (void)
   gtk_widget_show (label22);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (notebook_principal), gtk_notebook_get_nth_page (GTK_NOTEBOOK (notebook_principal), 4), label22);
 
+  g_signal_connect ((gpointer) hscale_capacite_aeroport, "value_changed",
+                    G_CALLBACK (on_hscale_capacite_aeroport_value_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spinbutton_capacite_aeroport, "value_changed",
+                    G_CALLBACK (on_spinbutton_capacite_aeroport_value_changed),
+                    NULL);
+  g_signal_connect ((gpointer) button_ajouter_aeroport, "clicked",
+                    G_CALLBACK (on_button_ajouter_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_modifier_aeroport, "clicked",
+                    G_CALLBACK (on_button_modifier_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_supprimer_aeroport, "clicked",
+                    G_CALLBACK (on_button_supprimer_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_vider_aeroport, "clicked",
+                    G_CALLBACK (on_button_vider_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_calculer_statistiques_aeroport, "clicked",
+                    G_CALLBACK (on_button_calculer_statistiques_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_rechercher_aeroport, "clicked",
+                    G_CALLBACK (on_button_rechercher_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_tout_afficher_aeroport, "clicked",
+                    G_CALLBACK (on_button_tout_afficher_aeroport_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) button_rechercher_aeroports_passager, "clicked",
+                    G_CALLBACK (on_button_rechercher_aeroports_passager_clicked),
+                    NULL);
+
   /* Store pointers to all widgets, for use by lookup_widget(). */
   GLADE_HOOKUP_OBJECT_NO_REF (window_main, window_main, "window_main");
   GLADE_HOOKUP_OBJECT (window_main, carthage_airways, "carthage_airways");
+  GLADE_HOOKUP_OBJECT (window_main, fixed15, "fixed15");
   GLADE_HOOKUP_OBJECT (window_main, notebook_principal, "notebook_principal");
-  GLADE_HOOKUP_OBJECT (window_main, fixed2, "fixed2");
-  GLADE_HOOKUP_OBJECT (window_main, alignment1, "alignment1");
-  GLADE_HOOKUP_OBJECT (window_main, vbox1, "vbox1");
-  GLADE_HOOKUP_OBJECT (window_main, auth_label_titre, "auth_label_titre");
-  GLADE_HOOKUP_OBJECT (window_main, fixed3, "fixed3");
-  GLADE_HOOKUP_OBJECT (window_main, entry1, "entry1");
-  GLADE_HOOKUP_OBJECT (window_main, entry2, "entry2");
-  GLADE_HOOKUP_OBJECT (window_main, auth_entry_mdp, "auth_entry_mdp");
-  GLADE_HOOKUP_OBJECT (window_main, auth_entry_login, "auth_entry_login");
-  GLADE_HOOKUP_OBJECT (window_main, auth_label_erreur, "auth_label_erreur");
-  GLADE_HOOKUP_OBJECT (window_main, auth_btn_connexion, "auth_btn_connexion");
-  GLADE_HOOKUP_OBJECT (window_main, fixed4, "fixed4");
-  GLADE_HOOKUP_OBJECT (window_main, auth_label_titre, "auth_label_titre");
-  GLADE_HOOKUP_OBJECT (window_main, fixed5, "fixed5");
-  GLADE_HOOKUP_OBJECT (window_main, notebook2, "notebook2");
+  GLADE_HOOKUP_OBJECT (window_main, fixed2_0, "fixed2_0");
+  GLADE_HOOKUP_OBJECT (window_main, alignment1_0, "alignment1_0");
+  GLADE_HOOKUP_OBJECT (window_main, vbox1_1, "vbox1_1");
+  GLADE_HOOKUP_OBJECT (window_main, auth_label_titre1, "auth_label_titre1");
+  GLADE_HOOKUP_OBJECT (window_main, fixed3_0, "fixed3_0");
+  GLADE_HOOKUP_OBJECT (window_main, entry1_0, "entry1_0");
+  GLADE_HOOKUP_OBJECT (window_main, entry2_0, "entry2_0");
+  GLADE_HOOKUP_OBJECT (window_main, auth_label_erreur_1, "auth_label_erreur_1");
+  GLADE_HOOKUP_OBJECT (window_main, auth_btn_connexion_0, "auth_btn_connexion_0");
+  GLADE_HOOKUP_OBJECT (window_main, auth_entry_mdp_0, "auth_entry_mdp_0");
+  GLADE_HOOKUP_OBJECT (window_main, auth_entry_login_0, "auth_entry_login_0");
+  GLADE_HOOKUP_OBJECT (window_main, fixed4_0, "fixed4_0");
+  GLADE_HOOKUP_OBJECT (window_main, auth_label_titre_2, "auth_label_titre_2");
+  GLADE_HOOKUP_OBJECT (window_main, fixed5_0, "fixed5_0");
+  GLADE_HOOKUP_OBJECT (window_main, notebook2_0, "notebook2_0");
   GLADE_HOOKUP_OBJECT (window_main, label9, "label9");
   GLADE_HOOKUP_OBJECT (window_main, label10, "label10");
   GLADE_HOOKUP_OBJECT (window_main, label11, "label11");
   GLADE_HOOKUP_OBJECT (window_main, label12, "label12");
   GLADE_HOOKUP_OBJECT (window_main, label13, "label13");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_aeroport, "fixed_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_fond_aeroport, "image_fond_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_titre_aeroport, "label_titre_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_soustitre_aeroport, "label_soustitre_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_fiche_aeroport, "label_sec_fiche_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_id_aeroport, "label_id_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_id_aeroport, "entry_id_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_code_iata_aeroport, "label_code_iata_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_code_iata_aeroport, "entry_code_iata_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_nom_aeroport, "label_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_nom_aeroport, "entry_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_ville_aeroport, "label_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_ville_aeroport, "entry_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_pays_aeroport, "label_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, combobox_pays_aeroport, "combobox_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_statut_aeroport, "label_statut_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, radiobutton_ouvert_aeroport, "radiobutton_ouvert_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, radiobutton_ferme_aeroport, "radiobutton_ferme_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_capacite_aeroport, "label_capacite_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hscale_capacite_aeroport, "hscale_capacite_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, spinbutton_capacite_aeroport, "spinbutton_capacite_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_ajouter_aeroport, "button_ajouter_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_ajouter_aeroport, "alignment_button_ajouter_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_ajouter_aeroport, "hbox_button_ajouter_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_ajouter_aeroport, "image_button_ajouter_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_ajouter_aeroport, "label_button_ajouter_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_modifier_aeroport, "button_modifier_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_modifier_aeroport, "alignment_button_modifier_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_modifier_aeroport, "hbox_button_modifier_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_modifier_aeroport, "image_button_modifier_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_modifier_aeroport, "label_button_modifier_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_supprimer_aeroport, "button_supprimer_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_supprimer_aeroport, "alignment_button_supprimer_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_supprimer_aeroport, "hbox_button_supprimer_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_supprimer_aeroport, "image_button_supprimer_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_supprimer_aeroport, "label_button_supprimer_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_vider_aeroport, "button_vider_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_vider_aeroport, "alignment_button_vider_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_vider_aeroport, "hbox_button_vider_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_vider_aeroport, "image_button_vider_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_vider_aeroport, "label_button_vider_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_statistiques_aeroport, "label_sec_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_calculer_statistiques_aeroport, "button_calculer_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_calculer_statistiques_aeroport, "alignment_button_calculer_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_calculer_statistiques_aeroport, "hbox_button_calculer_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_calculer_statistiques_aeroport, "image_button_calculer_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_calculer_statistiques_aeroport, "label_button_calculer_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, scrolledwindow_statistiques_aeroport, "scrolledwindow_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, treeview_statistiques_aeroport, "treeview_statistiques_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_recherche_aeroport, "label_sec_recherche_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, notebook_recherche_aeroport, "notebook_recherche_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_critere_id_aeroport, "fixed_critere_id_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_id_aeroport, "label_critere_id_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_critere_id_aeroport, "entry_critere_id_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_onglet_recherche_aeroport_1, "label_onglet_recherche_aeroport_1");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_critere_code_aeroport, "fixed_critere_code_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_code_aeroport, "label_critere_code_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_critere_code_aeroport, "entry_critere_code_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_onglet_recherche_aeroport_2, "label_onglet_recherche_aeroport_2");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_critere_nom_aeroport, "fixed_critere_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_nom_aeroport, "label_critere_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_critere_nom_aeroport, "entry_critere_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_onglet_recherche_aeroport_3, "label_onglet_recherche_aeroport_3");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_critere_ville_aeroport, "fixed_critere_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_ville_aeroport, "label_critere_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_critere_ville_aeroport, "entry_critere_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_onglet_recherche_aeroport_4, "label_onglet_recherche_aeroport_4");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_critere_multi_aeroport, "fixed_critere_multi_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_multi_ville_aeroport, "label_critere_multi_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, entry_critere_multi_ville_aeroport, "entry_critere_multi_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_critere_multi_pays_aeroport, "label_critere_multi_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, combobox_critere_multi_pays_aeroport, "combobox_critere_multi_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_onglet_recherche_aeroport_5, "label_onglet_recherche_aeroport_5");
+  GLADE_HOOKUP_OBJECT (window_main, checkbutton_ouverts_aeroport, "checkbutton_ouverts_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, checkbutton_trier_nom_aeroport, "checkbutton_trier_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_rechercher_aeroport, "button_rechercher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_rechercher_aeroport, "alignment_button_rechercher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_rechercher_aeroport, "hbox_button_rechercher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_rechercher_aeroport, "image_button_rechercher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_rechercher_aeroport, "label_button_rechercher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, button_tout_afficher_aeroport, "button_tout_afficher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_tout_afficher_aeroport, "alignment_button_tout_afficher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_tout_afficher_aeroport, "hbox_button_tout_afficher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_tout_afficher_aeroport, "image_button_tout_afficher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_tout_afficher_aeroport, "label_button_tout_afficher_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, scrolledwindow_aeroport, "scrolledwindow_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, treeview_aeroport, "treeview_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_charge_aeroport, "label_sec_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, calendar_charge_aeroport, "calendar_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_departs_charge_aeroport, "label_departs_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_departs_charge_aeroport, "label_valeur_departs_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_arrivees_charge_aeroport, "label_arrivees_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_arrivees_charge_aeroport, "label_valeur_arrivees_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_capacite_charge_aeroport, "label_capacite_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_capacite_charge_aeroport, "label_valeur_capacite_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_charge_aeroport, "label_charge_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, progressbar_charge_aeroport, "progressbar_charge_aeroport");
   GLADE_HOOKUP_OBJECT (window_main, label14, "label14");
   GLADE_HOOKUP_OBJECT (window_main, notebook_admin, "notebook_admin");
   GLADE_HOOKUP_OBJECT (window_main, fixed6, "fixed6");
@@ -351,6 +1445,47 @@ create_window_main (void)
   GLADE_HOOKUP_OBJECT (window_main, label16, "label16");
   GLADE_HOOKUP_OBJECT (window_main, label17, "label17");
   GLADE_HOOKUP_OBJECT (window_main, label18, "label18");
+  GLADE_HOOKUP_OBJECT (window_main, fixed_aeroports_passager, "fixed_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, image_fond_aeroports_passager, "image_fond_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_titre_aeroports_passager, "label_titre_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_soustitre_aeroports_passager, "label_soustitre_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_recherche_aeroports_passager, "label_sec_recherche_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, combobox_critere_aeroports_passager, "combobox_critere_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, entry_recherche_aeroports_passager, "entry_recherche_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_statut_aeroports_passager, "label_statut_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, radiobutton_tous_aeroports_passager, "radiobutton_tous_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, radiobutton_ouverts_aeroports_passager, "radiobutton_ouverts_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, radiobutton_fermes_aeroports_passager, "radiobutton_fermes_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, checkbutton_trier_nom_aeroports_passager, "checkbutton_trier_nom_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, button_rechercher_aeroports_passager, "button_rechercher_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, alignment_button_rechercher_aeroports_passager, "alignment_button_rechercher_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, hbox_button_rechercher_aeroports_passager, "hbox_button_rechercher_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, image_button_rechercher_aeroports_passager, "image_button_rechercher_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_button_rechercher_aeroports_passager, "label_button_rechercher_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, scrolledwindow_aeroports_passager, "scrolledwindow_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, treeview_aeroports_passager, "treeview_aeroports_passager");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_carte_aeroport, "label_sec_carte_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, image_carte_aeroport, "image_carte_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_nom_aeroport, "label_carte_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_nom_aeroport, "label_valeur_carte_nom_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_ville_aeroport, "label_carte_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_ville_aeroport, "label_valeur_carte_ville_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_pays_aeroport, "label_carte_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_pays_aeroport, "label_valeur_carte_pays_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_statut_aeroport, "label_carte_statut_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_statut_aeroport, "label_valeur_carte_statut_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_departs_aeroport, "label_carte_departs_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_departs_aeroport, "label_valeur_carte_departs_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_arrivees_aeroport, "label_carte_arrivees_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_carte_arrivees_aeroport, "label_valeur_carte_arrivees_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_carte_affluence_aeroport, "label_carte_affluence_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, progressbar_affluence_aeroport, "progressbar_affluence_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_sec_vols_du_jour_aeroport, "label_sec_vols_du_jour_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, calendar_vols_du_jour_aeroport, "calendar_vols_du_jour_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_jour_departs_aeroport, "label_jour_departs_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_jour_departs_aeroport, "label_valeur_jour_departs_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_jour_arrivees_aeroport, "label_jour_arrivees_aeroport");
+  GLADE_HOOKUP_OBJECT (window_main, label_valeur_jour_arrivees_aeroport, "label_valeur_jour_arrivees_aeroport");
   GLADE_HOOKUP_OBJECT (window_main, label19, "label19");
   GLADE_HOOKUP_OBJECT (window_main, label3, "label3");
   GLADE_HOOKUP_OBJECT (window_main, fixed7, "fixed7");
@@ -361,7 +1496,139 @@ create_window_main (void)
   GLADE_HOOKUP_OBJECT (window_main, label26, "label26");
   GLADE_HOOKUP_OBJECT (window_main, label21, "label21");
   GLADE_HOOKUP_OBJECT (window_main, label22, "label22");
+  GLADE_HOOKUP_OBJECT_NO_REF (window_main, tooltips, "tooltips");
 
   return window_main;
+}
+
+GtkWidget*
+create_dialog_suppression_aeroport (void)
+{
+  GtkWidget *dialog_suppression_aeroport;
+  GtkWidget *dialog_vbox_suppression_aeroport;
+  GtkWidget *hbox_suppression_aeroport;
+  GtkWidget *image_suppression_aeroport;
+  GtkWidget *label_message_suppression_aeroport;
+  GtkWidget *dialog_action_area_suppression_aeroport;
+  GtkWidget *button_annuler_suppression_aeroport;
+  GtkWidget *button_confirmer_suppression_aeroport;
+
+  dialog_suppression_aeroport = gtk_dialog_new ();
+  gtk_container_set_border_width (GTK_CONTAINER (dialog_suppression_aeroport), 6);
+  gtk_window_set_title (GTK_WINDOW (dialog_suppression_aeroport), _("Confirmation"));
+  gtk_window_set_position (GTK_WINDOW (dialog_suppression_aeroport), GTK_WIN_POS_CENTER_ON_PARENT);
+  gtk_window_set_modal (GTK_WINDOW (dialog_suppression_aeroport), TRUE);
+  gtk_window_set_resizable (GTK_WINDOW (dialog_suppression_aeroport), FALSE);
+  gtk_window_set_destroy_with_parent (GTK_WINDOW (dialog_suppression_aeroport), TRUE);
+  gtk_window_set_type_hint (GTK_WINDOW (dialog_suppression_aeroport), GDK_WINDOW_TYPE_HINT_DIALOG);
+  gtk_dialog_set_has_separator (GTK_DIALOG (dialog_suppression_aeroport), FALSE);
+
+  dialog_vbox_suppression_aeroport = GTK_DIALOG (dialog_suppression_aeroport)->vbox;
+  gtk_widget_show (dialog_vbox_suppression_aeroport);
+
+  hbox_suppression_aeroport = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (hbox_suppression_aeroport);
+  gtk_box_pack_start (GTK_BOX (dialog_vbox_suppression_aeroport), hbox_suppression_aeroport, TRUE, TRUE, 0);
+  gtk_container_set_border_width (GTK_CONTAINER (hbox_suppression_aeroport), 6);
+
+  image_suppression_aeroport = gtk_image_new_from_stock ("gtk-dialog-warning", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (image_suppression_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_suppression_aeroport), image_suppression_aeroport, FALSE, FALSE, 0);
+  gtk_misc_set_alignment (GTK_MISC (image_suppression_aeroport), 0.5, 0);
+
+  label_message_suppression_aeroport = gtk_label_new (_("<b><big>Supprimer cet a\303\251roport ?</big></b>\n\nL'a\303\251roport s\303\251lectionn\303\251 sera supprim\303\251 d\303\251finitivement.\nCette action est irr\303\251versible."));
+  gtk_widget_show (label_message_suppression_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_suppression_aeroport), label_message_suppression_aeroport, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (label_message_suppression_aeroport), TRUE);
+  gtk_label_set_line_wrap (GTK_LABEL (label_message_suppression_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_message_suppression_aeroport), 0, 0);
+
+  dialog_action_area_suppression_aeroport = GTK_DIALOG (dialog_suppression_aeroport)->action_area;
+  gtk_widget_show (dialog_action_area_suppression_aeroport);
+  gtk_button_box_set_layout (GTK_BUTTON_BOX (dialog_action_area_suppression_aeroport), GTK_BUTTONBOX_END);
+
+  button_annuler_suppression_aeroport = gtk_button_new_from_stock ("gtk-cancel");
+  gtk_widget_show (button_annuler_suppression_aeroport);
+  gtk_dialog_add_action_widget (GTK_DIALOG (dialog_suppression_aeroport), button_annuler_suppression_aeroport, GTK_RESPONSE_CANCEL);
+  GTK_WIDGET_SET_FLAGS (button_annuler_suppression_aeroport, GTK_CAN_DEFAULT);
+
+  button_confirmer_suppression_aeroport = gtk_button_new_from_stock ("gtk-delete");
+  gtk_widget_show (button_confirmer_suppression_aeroport);
+  gtk_dialog_add_action_widget (GTK_DIALOG (dialog_suppression_aeroport), button_confirmer_suppression_aeroport, GTK_RESPONSE_OK);
+  GTK_WIDGET_SET_FLAGS (button_confirmer_suppression_aeroport, GTK_CAN_DEFAULT);
+
+  /* Store pointers to all widgets, for use by lookup_widget(). */
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_suppression_aeroport, dialog_suppression_aeroport, "dialog_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_suppression_aeroport, dialog_vbox_suppression_aeroport, "dialog_vbox_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_suppression_aeroport, hbox_suppression_aeroport, "hbox_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_suppression_aeroport, image_suppression_aeroport, "image_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_suppression_aeroport, label_message_suppression_aeroport, "label_message_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_suppression_aeroport, dialog_action_area_suppression_aeroport, "dialog_action_area_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_suppression_aeroport, button_annuler_suppression_aeroport, "button_annuler_suppression_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_suppression_aeroport, button_confirmer_suppression_aeroport, "button_confirmer_suppression_aeroport");
+
+  return dialog_suppression_aeroport;
+}
+
+GtkWidget*
+create_dialog_aucun_aeroport (void)
+{
+  GtkWidget *dialog_aucun_aeroport;
+  GtkWidget *dialog_vbox_aucun_aeroport;
+  GtkWidget *hbox_aucun_aeroport;
+  GtkWidget *image_aucun_aeroport;
+  GtkWidget *label_message_aucun_aeroport;
+  GtkWidget *dialog_action_area_aucun_aeroport;
+  GtkWidget *button_confirmer_aucun_aeroport;
+
+  dialog_aucun_aeroport = gtk_dialog_new ();
+  gtk_container_set_border_width (GTK_CONTAINER (dialog_aucun_aeroport), 6);
+  gtk_window_set_title (GTK_WINDOW (dialog_aucun_aeroport), _("Information"));
+  gtk_window_set_position (GTK_WINDOW (dialog_aucun_aeroport), GTK_WIN_POS_CENTER_ON_PARENT);
+  gtk_window_set_modal (GTK_WINDOW (dialog_aucun_aeroport), TRUE);
+  gtk_window_set_resizable (GTK_WINDOW (dialog_aucun_aeroport), FALSE);
+  gtk_window_set_destroy_with_parent (GTK_WINDOW (dialog_aucun_aeroport), TRUE);
+  gtk_window_set_type_hint (GTK_WINDOW (dialog_aucun_aeroport), GDK_WINDOW_TYPE_HINT_DIALOG);
+  gtk_dialog_set_has_separator (GTK_DIALOG (dialog_aucun_aeroport), FALSE);
+
+  dialog_vbox_aucun_aeroport = GTK_DIALOG (dialog_aucun_aeroport)->vbox;
+  gtk_widget_show (dialog_vbox_aucun_aeroport);
+
+  hbox_aucun_aeroport = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (hbox_aucun_aeroport);
+  gtk_box_pack_start (GTK_BOX (dialog_vbox_aucun_aeroport), hbox_aucun_aeroport, TRUE, TRUE, 0);
+  gtk_container_set_border_width (GTK_CONTAINER (hbox_aucun_aeroport), 6);
+
+  image_aucun_aeroport = gtk_image_new_from_stock ("gtk-dialog-info", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (image_aucun_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_aucun_aeroport), image_aucun_aeroport, FALSE, FALSE, 0);
+  gtk_misc_set_alignment (GTK_MISC (image_aucun_aeroport), 0.5, 0);
+
+  label_message_aucun_aeroport = gtk_label_new (_("<b><big>Aucun a\303\251roport trouv\303\251</big></b>\n\nAucun a\303\251roport ne correspond \303\240 votre recherche.\nV\303\251rifiez l'orthographe ou changez de crit\303\250re."));
+  gtk_widget_show (label_message_aucun_aeroport);
+  gtk_box_pack_start (GTK_BOX (hbox_aucun_aeroport), label_message_aucun_aeroport, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (label_message_aucun_aeroport), TRUE);
+  gtk_label_set_line_wrap (GTK_LABEL (label_message_aucun_aeroport), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_message_aucun_aeroport), 0, 0);
+
+  dialog_action_area_aucun_aeroport = GTK_DIALOG (dialog_aucun_aeroport)->action_area;
+  gtk_widget_show (dialog_action_area_aucun_aeroport);
+  gtk_button_box_set_layout (GTK_BUTTON_BOX (dialog_action_area_aucun_aeroport), GTK_BUTTONBOX_END);
+
+  button_confirmer_aucun_aeroport = gtk_button_new_from_stock ("gtk-ok");
+  gtk_widget_show (button_confirmer_aucun_aeroport);
+  gtk_dialog_add_action_widget (GTK_DIALOG (dialog_aucun_aeroport), button_confirmer_aucun_aeroport, GTK_RESPONSE_OK);
+  GTK_WIDGET_SET_FLAGS (button_confirmer_aucun_aeroport, GTK_CAN_DEFAULT);
+
+  /* Store pointers to all widgets, for use by lookup_widget(). */
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_aucun_aeroport, dialog_aucun_aeroport, "dialog_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_aucun_aeroport, dialog_vbox_aucun_aeroport, "dialog_vbox_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_aucun_aeroport, hbox_aucun_aeroport, "hbox_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_aucun_aeroport, image_aucun_aeroport, "image_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_aucun_aeroport, label_message_aucun_aeroport, "label_message_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT_NO_REF (dialog_aucun_aeroport, dialog_action_area_aucun_aeroport, "dialog_action_area_aucun_aeroport");
+  GLADE_HOOKUP_OBJECT (dialog_aucun_aeroport, button_confirmer_aucun_aeroport, "button_confirmer_aucun_aeroport");
+
+  return dialog_aucun_aeroport;
 }
 
