@@ -889,7 +889,7 @@ create_window_main (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label62), 0, 0.5);
 
-  label63 = gtk_label_new (_("Places disponiblees"));
+  label63 = gtk_label_new (_("Places disponibles"));
   gtk_widget_show (label63);
   gtk_table_attach (GTK_TABLE (avion_table_form), label63, 0, 1, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
@@ -926,7 +926,7 @@ create_window_main (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label64), 0, 0.5);
 
-  label65 = gtk_label_new (_("Places res\303\251rv\303\251es"));
+  label65 = gtk_label_new (_("Places r\303\251serv\303\251es"));
   gtk_widget_show (label65);
   gtk_table_attach (GTK_TABLE (avion_table_form), label65, 2, 3, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
@@ -1117,7 +1117,7 @@ create_window_main (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label73), 0, 0.5);
 
-  label74 = gtk_label_new (_("Passegers pr\303\251vus"));
+  label74 = gtk_label_new (_("Passagers pr\303\251vus"));
   gtk_widget_show (label74);
   gtk_table_attach (GTK_TABLE (avion_table_dispo), label74, 3, 4, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
