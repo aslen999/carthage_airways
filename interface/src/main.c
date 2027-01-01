@@ -11,6 +11,95 @@
 
 #include "interface.h"
 #include "support.h"
+#include "callbacks.h"
+#include "avion.h"
+
+/* ------------------------------------------------------------------
+   Image de fond d'un onglet (même méthode que les autres onglets :
+   l'image est peinte comme fond, elle reste toujours derrière les
+   boutons, les champs et la liste).
+   ------------------------------------------------------------------ */
+
+/* Adapte l'image à la taille de l'onglet, puis la peint comme fond */
+void
+peindre_fond (GtkWidget *boite, GtkAllocation *taille, gpointer user_data)
+{
+  GdkPixbuf *original = (GdkPixbuf *) g_object_get_data (G_OBJECT (boite), "fond");
+  GdkPixbuf *adapte;
+  GdkPixmap *pixmap = NULL;
+  GtkStyle *style;
+
+  if (original == NULL || taille->width < 2 || taille->height < 2)
+    return;
+
+  /* déjà peinte à cette taille : rien à refaire */
+  if (GPOINTER_TO_INT (g_object_get_data (G_OBJECT (boite), "largeur")) == taille->width &&
+      GPOINTER_TO_INT (g_object_get_data (G_OBJECT (boite), "hauteur")) == taille->height)
+    return;
+  g_object_set_data (G_OBJECT (boite), "largeur", GINT_TO_POINTER (taille->width));
+  g_object_set_data (G_OBJECT (boite), "hauteur", GINT_TO_POINTER (taille->height));
+
+  adapte = gdk_pixbuf_scale_simple (original, taille->width, taille->height,
+                                    GDK_INTERP_BILINEAR);
+  gdk_pixbuf_render_pixmap_and_mask (adapte, &pixmap, NULL, 0);
+  g_object_unref (adapte);
+
+  style = gtk_style_copy (gtk_widget_get_style (boite));
+  style->bg_pixmap[GTK_STATE_NORMAL] = pixmap;
+  gtk_widget_set_style (boite, style);
+  g_object_unref (style);
+}
+
+/* Met l'image "fichier" (dossier pixmaps) en fond de l'onglet "nom_page".
+   marge_haut laisse voir le bandeau du haut de l'image (titre). */
+void
+fond_onglet (GtkWidget *fenetre, const char *nom_page, const char *fichier, gint marge_haut)
+{
+  GtkWidget *page, *notebook, *onglet, *boite, *alignement, *image;
+  GdkPixbuf *pixbuf;
+  gint numero;
+
+  page = lookup_widget (fenetre, nom_page);
+  if (page == NULL)
+    return;
+  notebook = gtk_widget_get_parent (page);
+  if (!GTK_IS_NOTEBOOK (notebook))
+    return;
+
+  /* charger l'image depuis le dossier pixmaps */
+  image = create_pixmap (fenetre, fichier);
+  pixbuf = gtk_image_get_pixbuf (GTK_IMAGE (image));
+  if (pixbuf == NULL)
+    {
+      gtk_widget_destroy (image);
+      return;
+    }
+  g_object_ref (pixbuf);
+  gtk_widget_destroy (image);
+
+  /* placer le contenu de l'onglet dans une boîte qui porte le fond */
+  numero = gtk_notebook_page_num (GTK_NOTEBOOK (notebook), page);
+  onglet = gtk_notebook_get_tab_label (GTK_NOTEBOOK (notebook), page);
+  g_object_ref (page);
+  g_object_ref (onglet);
+  gtk_notebook_remove_page (GTK_NOTEBOOK (notebook), numero);
+
+  boite = gtk_event_box_new ();
+  alignement = gtk_alignment_new (0, 0, 1, 1);
+  gtk_alignment_set_padding (GTK_ALIGNMENT (alignement), marge_haut, 6, 6, 6);
+  gtk_container_add (GTK_CONTAINER (alignement), page);
+  gtk_container_add (GTK_CONTAINER (boite), alignement);
+  gtk_notebook_insert_page (GTK_NOTEBOOK (notebook), boite, onglet, numero);
+  g_object_unref (page);
+  g_object_unref (onglet);
+
+  g_object_set_data_full (G_OBJECT (boite), "fond", pixbuf,
+                          (GDestroyNotify) g_object_unref);
+  g_signal_connect (G_OBJECT (boite), "size-allocate",
+                    G_CALLBACK (peindre_fond), NULL);
+  gtk_widget_show (alignement);
+  gtk_widget_show (boite);
+}
 
 int
 main (int argc, char *argv[])
@@ -27,6 +116,7 @@ main (int argc, char *argv[])
   gtk_init (&argc, &argv);
 
   add_pixmap_directory (PACKAGE_DATA_DIR "/" PACKAGE "/pixmaps");
+  add_pixmap_directory ("../pixmaps");
 
   /*
    * The following code was added by Glade to create one of each component
@@ -34,9 +124,12 @@ main (int argc, char *argv[])
    * the project. Delete any components that you don't want shown initially.
    */
   window_main = create_window_main ();
+  fond_onglet (window_main, "avion_vbox", "fond_avions_admin.png", 50);
+  fond_onglet (window_main, "perso_avion_vbox", "fond_avions_perso.png", 50);
   gtk_widget_show (window_main);
-
+  verifier_maintenance();
+  afficher_avions(lookup_widget(window_main, "avion_treeview"), FICHIER_AVIONS);
+  afficher_avions(lookup_widget(window_main, "perso_avion_treeview"), FICHIER_AVIONS);
   gtk_main ();
   return 0;
 }
-
